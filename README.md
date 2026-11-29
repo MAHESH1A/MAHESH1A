@@ -1,6 +1,6 @@
 <h1 align="center">CH Mahesh</h1>
-<h3 align="center">Physical Design Trainee · ECE Graduate 2026</h3>
-<p align="center">Amrita Vishwa Vidyapeetham, Coimbatore</p>
+<h3 align="center">Physical Design Trainee </h3>
+<p align="center">2026 ECE graduate from Amrita Vishwa Vidyapeetham, Coimbatore, with exposure to Synopsys ICC2 and PrimeTime. I took the picorv32a RISC-V core through a full RTL-to-GDSII flow on the SkyWater 130nm PDK</p>
 
 <p align="center">
   <a href="mailto:maheshchintalapudi258@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
