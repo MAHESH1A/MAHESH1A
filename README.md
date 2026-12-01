@@ -43,6 +43,5 @@ Full **RTL-to-GDSII flow** of the `picorv32a` RISC-V core on the **SkyWater 130n
 
 I'm actively looking for **entry-level opportunities in Physical Design / VLSI / EDA**.
 
-- **Phone:** 8925738070
 - **Email:** maheshchintalapudi258@gmail.com
 - **LinkedIn:** [linkedin.com/in/mahesh-ch](https://www.linkedin.com/in/mahesh-ch-7379542a9/)
